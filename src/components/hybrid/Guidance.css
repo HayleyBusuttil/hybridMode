@@ -1,0 +1,178 @@
+/* Information icons */
+
+.info-tip-button {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  margin-left: 4px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--color-accent);
+  font-size: 15px;
+  vertical-align: middle;
+  cursor: pointer;
+}
+
+.info-tip-button:hover,
+.info-tip-button[aria-expanded="true"] {
+  background: var(--color-accent-soft);
+}
+
+.info-tip-panel {
+  margin: 8px 0 14px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--color-accent-soft);
+  color: var(--color-text);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+/* Help me choose */
+
+.help-panel {
+  margin-bottom: 28px;
+  padding: 14px 18px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.help-panel-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.help-panel-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 32px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-accent-strong);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.help-panel-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 32px;
+  padding: 0 13px;
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius-pill);
+  background: var(--color-bg);
+  color: var(--color-accent-strong);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.help-panel-chip i {
+  font-size: 10px;
+}
+
+.help-panel-intro {
+  margin: 10px 0 16px;
+  color: var(--color-text-secondary);
+  font-size: 13px;
+}
+
+.help-panel-questions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.help-panel-questions label {
+  display: grid;
+  gap: 8px;
+  color: var(--color-text);
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.help-panel-questions select {
+  width: 100%;
+  height: 42px;
+  padding: 0 11px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.help-panel-result {
+  margin: 14px 0 0;
+  color: var(--color-text-secondary);
+  font-size: 13px;
+}
+
+/* Prompt shown when the participant seems stuck */
+
+.adaptive-prompt {
+  position: fixed;
+  right: max(20px, var(--page-gutter));
+  bottom: 24px;
+  z-index: 150;
+  width: min(340px, calc(100vw - 40px));
+  padding: 18px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  background: var(--color-bg);
+  box-shadow: 0 12px 28px rgba(23, 23, 23, 0.16);
+}
+
+/* Sit over the image, clear of the size and Add to Bag buttons */
+.adaptive-prompt.on-product {
+  right: auto;
+  left: max(20px, var(--page-gutter));
+}
+
+.adaptive-prompt p {
+  margin: 0 0 14px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.adaptive-prompt-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.adaptive-prompt button {
+  min-height: 38px;
+  padding: 0 14px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.adaptive-accept {
+  border: 1px solid var(--color-accent);
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+}
+
+.adaptive-dismiss {
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-bg);
+  color: var(--color-text-secondary);
+}
+
+@media (max-width: 750px) {
+  .help-panel-questions {
+    grid-template-columns: 1fr;
+  }
+}
